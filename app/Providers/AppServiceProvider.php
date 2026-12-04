@@ -8,6 +8,7 @@ use Illuminate\Support\Facades\Schema;
 use Illuminate\Support\ServiceProvider;
 use Livewire\Livewire;
 use Opcodes\LogViewer\Facades\LogViewer;
+use Illuminate\Foundation\DevCommands;
 
 class AppServiceProvider extends ServiceProvider
 {
@@ -34,5 +35,6 @@ class AppServiceProvider extends ServiceProvider
                 abort(404);
             }
         });
+        DevCommands::artisan('schedule:work', 'scheduler');
     }
 }

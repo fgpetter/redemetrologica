@@ -19,7 +19,8 @@ yarn-error.log
 /.idea
 /.vscode
 /.cursor
-/.claude
+/.claude/*
+!/.claude/rules
 /.playwright-mcp
 public/vendor/log-viewer/*
 _ide_helper_models.php
@@ -28,7 +29,6 @@ _ide_helper.php
 .cursorrules
 laradumps.yaml
 .gitignore
-AGENTS.md
-opencode.json
+.mcp.json
 .agents
 boost.json

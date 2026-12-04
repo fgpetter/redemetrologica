@@ -1,5 +1,8 @@
 # Rodada diária e envio de e-mails agendados
 
+Status: Aceita · 2026-11-23 · Substitui: —
+Afeta: app/Console/Kernel.php, app/Console/Commands/**, app/Support/ProcessosAgendados.php, config/queue.php, config/logging.php · — · Rodada Agendada
+
 ## Agendamento
 
 O Laravel inicia `agendamentos:executar-rodada` às 00h em `America/Sao_Paulo` com a proteção `withoutOverlapping()`. A rodada chama, em ordem, os comandos de certificados de cursos, certificados Interlab, cartas de senha Interlab, lembretes de procedimento de laboratório, proposta de ações e ações corretivas, e e-mails automáticos de cursos.
