@@ -123,7 +123,9 @@
 
             <div class="tab-pane" id="rodadas" role="tabpanel"> <!-- rodadas -->
                 <div class="col-12">
-                    <x-painel.agenda-interlab.rodadas :agendainterlab="$agendainterlab" />
+                    @if ($agendainterlab->id)
+                        <x-painel.agenda-interlab.rodadas :agendainterlab="$agendainterlab" />
+                    @endif
                 </div>
             </div>
 

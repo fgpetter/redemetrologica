@@ -27,6 +27,14 @@ class AgendaInterlabInsertQueryCountTest extends TestCase
         return $user;
     }
 
+    public function test_insert_create_page_renders_without_rodadas_component(): void
+    {
+        $this->actingAs($this->usuarioFuncionario())
+            ->get(route('agenda-interlab-insert'))
+            ->assertOk()
+            ->assertDontSeeLivewire('rodadas.listview');
+    }
+
     public function test_insert_edit_page_keeps_query_count_under_budget(): void
     {
         $interlab = Interlab::query()->create([
